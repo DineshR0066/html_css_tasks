@@ -42,11 +42,11 @@ main {
     cursor: pointer;
 }
 
-.service_nav:hover {
+.service_nav:hover, .portfolio_nav:hover, .company_nav:hover, .resource_nav:hover {
     color: #fb7000;
 }
 
-.portfolio_nav:hover {
+/* .portfolio_nav:hover {
      color: #fb7000;
 }
 
@@ -56,7 +56,7 @@ main {
 
 .resource_nav:hover {
      color: #fb7000;
-}
+} */
 
 .nav-button {
     display:flex;
@@ -114,6 +114,10 @@ main {
 
 .services article {
     flex : 1 1 30%;
+}
+
+.web-img{
+    width : 10%;
 }
 
 .services h3 {
